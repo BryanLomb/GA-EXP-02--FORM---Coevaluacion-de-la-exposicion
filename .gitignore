@@ -1,0 +1,22 @@
+# Auxiliares de LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+*.nav
+*.snm
+*.vrb
+*.xdv
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# OJO: informe.pdf NO se ignora (requisito P2)
